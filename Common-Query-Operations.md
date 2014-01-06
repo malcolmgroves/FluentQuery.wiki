@@ -9,4 +9,4 @@ Take      | Take will enumerate up to the specified number of items, then ignore
 TakeWhile | TakeWhile will continue enumerating items while the supplied Predicate evaluates True, after which it will ignore the remaining items.
 Where     | Filter the items enumerated to only those that evaluate true when passed into the supplied Predicate 
  
-Depending on the type being queried, FluentQuery supports additional query operations. For mroe details, check out the Type-specific Operations page
+Depending on the type being queried, FluentQuery supports additional query operations. For more details, check out the [Type-specific Operations](type-specific-operations) page
