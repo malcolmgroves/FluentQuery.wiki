@@ -4,7 +4,7 @@ For example:
 
     Query.EndsWith('e') 
 
-EndsWith is not a Terminating Operation, as I can continue on to specify further operations, like so:
+EndsWith is not a Terminating Operation, as we can continue on to specify further operations, like so:
 
     Query.EndsWith('e').StartsWith('a')
 
