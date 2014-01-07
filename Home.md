@@ -5,5 +5,6 @@ The following reference pages give some further specifics, but as always, the co
 * [Supported Containers](wiki/Supported-Containers)
 * Query Operations
   * [Bound vs Unbound Queries](wiki/bound-vs-unbound-queries)
+  * [Terminating Operations](wiki/terminating-operations) 
   * [Standard Query Operations](wiki/common-query-operations)
   * [Type-specific Query Operations](wiki/type-specific-operations)
