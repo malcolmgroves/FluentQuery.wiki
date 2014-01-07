@@ -20,3 +20,5 @@ IsSurrogate     | Yes   | Yes     |             | Enumerates items that are Unic
 IsSymbol        | Yes   | Yes     |             | Enumerates items that are Unicode symbols 
 IsUpper         | Yes   | Yes     |             | Enumerates items that are upper case 
 IsWhitespace    | Yes   | Yes     |             | Enumerates items that are Unicode whitespace characters 
+ToAString | Yes   |         | Yes         | Returns a String containing the Chars that match the query  
+Predicate |       | Yes     | Yes         | Returns a [TPredicate&lt;Char>](http://docwiki.embarcadero.com/Libraries/en/System.SysUtils.TPredicate) encapsulating the Unbound Query logic.  
