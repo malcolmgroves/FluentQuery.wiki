@@ -10,6 +10,8 @@ EndsWith is not a Terminating Operation, as I can continue on to specify further
 
 However, Predicate is a Terminating Operation, as it is not possible to specify further query operations. It effectively marks the end of your query. 
 
+    Query.EndsWith('e').Predicate
+
 In more strict terms, a Terminating Operation is one that does not return a Query Enumerator (Bound or Unbound) as Non-terminating Operations do. Sticking to our string query example above:
 
     Query.EndsWith('e') 
