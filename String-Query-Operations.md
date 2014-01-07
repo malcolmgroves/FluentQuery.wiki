@@ -9,6 +9,6 @@ Contains  | Yes   | Yes     |             | Enumerates items that contain the su
 StartsWith| Yes   | Yes     |             | Enumerates items that start with the supplied string. 
 EndsWith  | Yes   | Yes     |             | Enumerates items that end with the supplied string. 
 ToTStrings| Yes   |         | Yes         | Returns a TStrings object containing the Strings that match the query  
-Predicate |       | Yes     | Yes         | Returns a [TPredicate<String>](http://docwiki.embarcadero.com/Libraries/en/System.SysUtils.TPredicate) encapsulating the Unbound Query logic.  
+Predicate |       | Yes     | Yes         | Returns a [TPredicate&lt;String>](http://docwiki.embarcadero.com/Libraries/en/System.SysUtils.TPredicate) encapsulating the Unbound Query logic.  
 
 Note, all String Query Operations can be either case-sensitive or case-insensitive, but are case-insensitive by default.
