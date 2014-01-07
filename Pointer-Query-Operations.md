@@ -2,6 +2,6 @@ In addition to the [Common Query operations](common-query-operations), FluentQue
 
 For querying Pointers (say, in a TList, or a TList&lt;Pointer>, the additional operations are:
 
-Operation | Description 
-:-------- | :----------  
-IsAssigned| Enumerates non-nil items. 
+Operation | [Bound](bound-vs-unbound-queries) | [Unbound](bound-vs-unbound-queries) | [Terminating](terminating-operations) | Description 
+:-------- | :---- | :------ | :---------- | :----------  
+IsAssigned| Yes   | Yes     |             | Enumerates non-nil items. 
