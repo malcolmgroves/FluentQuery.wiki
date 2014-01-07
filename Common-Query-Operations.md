@@ -1,6 +1,6 @@
 FluentQuery currently supports the following operations across all collection types:
 
-Operation | [Bound](wiki/bound-vs-unbound-queries) | [Unbound](wiki/bound-vs-unbound-queries) | Description 
+Operation | [Bound](bound-vs-unbound-queries) | [Unbound](bound-vs-unbound-queries) | Description 
 :-------- | :---- | :------ | :---------- 
 First     | Yes   | Yes     | Enumerate the first item, ignoring the remainder. 
 Skip      | Yes   | Yes     |  Skip will bypass the specified number of items from the start of the enumeration, after which it will enumerate the remaining items as normal.
