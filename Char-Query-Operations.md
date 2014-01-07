@@ -1,4 +1,4 @@
-In addition to the Common Query operations, FluentQuery supports operations specific to the type being queried.
+In addition to the [Common Query operations](common-query-operations), FluentQuery supports operations specific to the type being queried.
 
 For querying chars (say, in a String, or a TList&lt;char>, the additional operations are:
 
