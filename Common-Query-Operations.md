@@ -2,7 +2,7 @@ FluentQuery currently supports the following operations across all collection ty
 
 Operation | Bound | Unbound | Description 
 :-------- | :---- | :------ | :---------- 
-First     |       |         | Enumerate the first item, ignoring the remainder. 
+First     | [x]   | [X]     | Enumerate the first item, ignoring the remainder. 
 Skip      |       |         |  Skip will bypass the specified number of items from the start of the enumeration, after which it will enumerate the remaining items as normal.
 SkipWhile |       |         |  SkipWhile will bypass items at the start of the enumeration while the supplied Predicate evaluates True. Once the Predicate evaluates false, all remaining items will be enumerated as normal.
 Take      |       |         |  Take will enumerate up to the specified number of items, then ignore the remainder.
