@@ -26,4 +26,6 @@ returns an IBoundStringQueryEnumerator, which also contains further query operat
 
 returns a TPredicate&lt;String>, which does not contain any query operations.
 
+Terminating Operations and for..in loops
+----------------------------------------
 It follows that as for..in loops operate on Enumerators, only Unterminated Queries (ie. queries containing no Terminating Operations) can be used in a for..in loop. 
