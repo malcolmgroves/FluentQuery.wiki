@@ -1,6 +1,6 @@
 In simple terms, a Terminating Operation is one that stops you from adding further query operations. 
 
-For example:   
+In the following query:   
 
     Query.EndsWith('e') 
 
