@@ -2,9 +2,8 @@ FluentQuery is a declarative query API for Collections/Containers in Delphi. If 
 
 The following reference pages give some further specifics, but as always, the code is the authoritative source of information.
 
-* [Supported Containers](wiki/Supported-Containers)
-* Query Operations
+* FluentQuery Concepts
   * [Bound vs Unbound Queries](wiki/bound-vs-unbound-queries)
   * [Terminating Operations](wiki/terminating-operations) 
-  * [Standard Query Operations](wiki/common-query-operations)
-  * [Type-specific Query Operations](wiki/type-specific-operations)
+* [Supported Containers](wiki/Supported-Containers)
+* [Query Operations](wiki/query-operations)
