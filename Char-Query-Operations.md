@@ -22,8 +22,12 @@ IsWhitespace    | Yes   | Yes     |             | Enumerates chars that are Unic
 Matches         | Yes   | Yes     |             | Enumerates chars that match the supplied char. Can be either case-sensitive or insensitive, but is insensitive by default.
 Predicate |       | Yes     | Yes         | Returns a [TPredicate&lt;Char>](http://docwiki.embarcadero.com/Libraries/en/System.SysUtils.TPredicate) encapsulating the supplied Unbound Query logic.  
 Skip      | Yes   | Yes     |             |  Skip will bypass the specified number of chars from the start of the enumeration, after which it will enumerate the remaining chars as normal.
-SkipWhile | Yes   | Yes     |             |  SkipWhile will bypass chars at the start of the enumeration while the supplied Predicate evaluates True. Once the Predicate evaluates false, all remaining chars will be enumerated as normal.
+SkipWhile(Predicate) | Yes   | Yes     |             |  SkipWhile will bypass chars at the start of the enumeration while the supplied Predicate evaluates True. Once the Predicate evaluates false, all remaining chars will be enumerated as normal.
+SkipWhile(UnboundQuery) | Yes   | Yes     |             |  SkipWhile will bypass chars at the start of the enumeration that match the supplied [Unbound Query](bound-vs-unbound-queries). Once a char does not match the supplied query, all remaining chars will be enumerated as normal.
 Take      | Yes   | Yes     |             |  Take will enumerate up to the specified number of chars, then ignore the remainder.
-TakeWhile | Yes   | Yes     |             |  TakeWhile will continue enumerating chars while the supplied Predicate evaluates True, after which it will ignore the remaining chars.
+TakeWhile(Predicate) | Yes   | Yes     |             |  TakeWhile will continue enumerating chars while the supplied Predicate evaluates True, after which it will ignore the remaining chars.
+TakeWhile(UnboundQuery) | Yes   | Yes     |             |  TakeWhile will continue enumerating chars while they match the supplied [Unbound Query](bound-vs-unbound-queries), after which it will ignore the remaining chars.
 ToAString | Yes   |         | Yes         | Returns a String containing the chars that match the query  
-Where     | Yes   | Yes     |             |  Filter the chars enumerated to only those that evaluate true when passed into the supplied Predicate 
+Where(Predicate) | Yes   | Yes     |             |  Filter the chars enumerated to only those that evaluate true when passed into the supplied Predicate 
+WhereNot(Predicate) | Yes   | Yes     |             |  Filter the chars enumerated to only those that evaluate false when passed into the supplied Predicate 
+WhereNot(UnboundQuery) | Yes   | Yes     |             |  Filter the chars enumerated to only those that do not match the supplied [Unbound Query](bound-vs-unbound-queries) 
