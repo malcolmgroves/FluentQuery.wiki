@@ -2,6 +2,7 @@ FluentQuery supports the following operations when querying chars from a contain
 
 Operation | [Bound](bound-vs-unbound-queries) | [Unbound](bound-vs-unbound-queries) | [Terminating](terminating-operations) | Description 
 :-------- | :---- | :------ | :---------- | :----------  
+Equals         | Yes   | Yes     |             | Enumerates chars that are exact, case-sensitive matches to the supplied char. 
 First     | Yes   | Yes     |             | Enumerate the first char, ignoring the remainder. 
 From      |       | Yes     |             |  From allows you to specify the source of the data you are querying. It is also From which transforms an [Unbound Query into a Bound Query](bound-vs-unbound-queries).
 IsControl       | Yes   | Yes     |             | Enumerates chars that are Unicode control characters
@@ -20,6 +21,7 @@ IsSymbol        | Yes   | Yes     |             | Enumerates chars that are Unic
 IsUpper         | Yes   | Yes     |             | Enumerates chars that are upper case 
 IsWhitespace    | Yes   | Yes     |             | Enumerates chars that are Unicode whitespace characters 
 Matches         | Yes   | Yes     |             | Enumerates chars that match the supplied char. Can be either case-sensitive or insensitive, but is insensitive by default.
+NotEquals         | Yes   | Yes     |             | Enumerates chars that are not exact, case-sensitive matches to the supplied char. 
 Predicate |       | Yes     | Yes         | Returns a [TPredicate&lt;Char>](http://docwiki.embarcadero.com/Libraries/en/System.SysUtils.TPredicate) encapsulating the supplied Unbound Query logic.  
 Skip      | Yes   | Yes     |             |  Skip will bypass the specified number of chars from the start of the enumeration, after which it will enumerate the remaining chars as normal.
 SkipWhile(Predicate) | Yes   | Yes     |             |  SkipWhile will bypass chars at the start of the enumeration while the supplied Predicate evaluates True. Once the Predicate evaluates false, all remaining chars will be enumerated as normal.
