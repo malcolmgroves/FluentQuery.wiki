@@ -3,6 +3,7 @@ FluentQuery determines which query operations are available to you by looking at
 For more details of the operations available, click on the type below:
 
 * [Char Query Operations](char-query-operations)
+* [Integer Query Operations](integer-query-operations)
 * [Generic Query Operations](generic-query-operations)
 * [Pointer Query Operations](pointer-query-operations) 
 * [String Query Operations](string-query-operations)
