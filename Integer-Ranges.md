@@ -14,22 +14,20 @@ These can of course be used with [Terminating](terminating-operations) Integer o
 
     I := Range(100, 200).Even.Sum;
 
-Gives the Sum of all even values between 100 and 200. Likewise:
+Gives the Sum of all even values between 100 and 200. Likewise, the following code results in MyList containing a reference to a TList<Integer> of all even values between 100 and 200.:
 
     MyList := Range(100, 200).Even.ToTList;
 
-Results in MyList containing a reference to a TList<Integer> of all even values between 100 and 200.
-
 ## Default Values
 
-The first parameter (Start) has a default value of 0, while the second parameter has a default value of MaxInt. Therefore:
+The first parameter (Start) has a default value of 0, while the second parameter has a default value of MaxInt. Therefore, this code will enumerate all Odd values between 100 and MaxInt:
 
     for I in Range(100).Odd do
 
-will enumerate all Odd values between 100 and MaxInt, while:
+While this code will enumerate all Odd values between 0 and MaxIn: 
 
     for I in Range.Even do
 
-will enumerate all Odd values between 0 and MaxInt.
+
 
  
