@@ -6,6 +6,8 @@ For example, if you want to enumerate all Even numbered values between 100 and 2
 
 Note, there was no need to call Query or From, as the Range method returns a [Bound](bound-vs-unbound-queries) Integer Query. 
 
+Also note, FluentQuery Ranges are Lazy, that is, the next value in the range is generated on request.  
+
 If you want to enumerate the same values but in reverse, just swap the values:
  
     for I in Range(200, 100).Even do
@@ -27,7 +29,6 @@ The first parameter (Start) has a default value of 0, while the second parameter
 While this code will enumerate all Odd values between 0 and MaxIn: 
 
     for I in Range.Even do
-
 
 
  
