@@ -5,6 +5,6 @@ FluentQuery currently supports querying over the following types of containers:
 * [Chars](char-query-operations) in a String
 * [Pointers](pointer-query-operations) in a TList
 * [Integers](integer-query-operations) in a generic container, such as a TList<Integer>, etc
-* [Integers](integer-query-operations) in a Range
+* [Integers](integer-query-operations) in a [Range](integer-range)
 
 Additional containers are being added as required, but this should cover a lot of common cases.
