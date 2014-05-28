@@ -14,10 +14,12 @@ Skip      | Yes   | Yes     |             |  Skip will bypass the specified numb
 SkipWhile(Predicate) | Yes   | Yes     |             |  SkipWhile will bypass strings at the start of the enumeration while the supplied Predicate evaluates True. Once the Predicate evaluates false, all remaining strings will be enumerated as normal.
 SkipWhile(UnboundQuery) | Yes   | Yes     |             |  SkipWhile will bypass strings at the start of the enumeration that match the supplied [Unbound Query](bound-vs-unbound-queries). Once a string does not match the supplied query, all remaining strings will be enumerated as normal.
 StartsWith| Yes   | Yes     |             | Enumerates strings that start with the supplied string. 
+Substring| Yes   | Yes     |             | Enumerates strings, returning substrings, given a StartingIndex and an optional Length. Subsequent query operations will only enumerate the substring, not the original string. 
 Take      | Yes   | Yes     |             |  Take will enumerate up to the specified number of strings, then ignore the remainder.
 TakeWhile(Predicate) | Yes   | Yes     |             |  TakeWhile will continue enumerating strings while the supplied Predicate evaluates True, after which it will ignore the remaining strings.
 TakeWhile(UnboundQuery) | Yes   | Yes     |             |  TakeWhile will continue enumerating strings while they match the supplied [Unbound Query](bound-vs-unbound-queries), after which it will ignore the remaining strings.
 ToTStrings| Yes   |         | Yes         | Returns a TStrings object containing the Strings that match the query  
+Value   | Yes   | Yes     |             | Enumerates Name=Value strings, returning the Value portion for the  supplied name. 
 Where(Predicate)     | Yes   | Yes     |             |  Filter the strings enumerated to only those that evaluate true when passed into the supplied Predicate 
 WhereNot(Predicate) | Yes   | Yes     |             |  Filter the strings enumerated to only those that evaluate false when passed into the supplied Predicate 
 WhereNot(UnboundQuery) | Yes   | Yes     |             |  Filter the strings enumerated to only those that do not match the supplied [Unbound Query](bound-vs-unbound-queries) 
