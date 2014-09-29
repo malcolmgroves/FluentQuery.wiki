@@ -16,11 +16,11 @@ In more strict terms, a Terminating Operation is one that does not return a Quer
 
     Query.EndsWith('e') 
 
-returns an IUnboundStringQueryEnumerator which contains further query operations. 
+returns an IUnboundStringQuery which contains further query operations. 
 
     Query.From(Listbox1.Items).EndsWith('e')
 
-returns an IBoundStringQueryEnumerator, which also contains further query operations. 
+returns an IBoundStringQuery, which also contains further query operations. 
 
     Query.EndsWith('e').Predicate
 
