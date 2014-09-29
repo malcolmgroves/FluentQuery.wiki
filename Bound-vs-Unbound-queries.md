@@ -4,13 +4,13 @@ An Unbound Query has not yet been assigned to a source of data. So the following
 
     Query.EndsWith('e')
 
-is unbound, as we have not yet said what we're querying from. If you have a look at Code Completion for the EndsWith function above, it is returning an IUnboundStringQueryEnumerator.
+is unbound, as we have not yet said what we're querying from. If you have a look at Code Completion for the EndsWith function above, it is returning an IUnboundStringQuery.
 
 If we continue on and type a From function:
 
     Query.EndsWith('e').From(Listbox1.Items)
 
-we now have a Bound Query. Again, Code Completion will show you that we are getting back a IBoundStringQueryEnumerator.
+we now have a Bound Query. Again, Code Completion will show you that we are getting back a IBoundStringQuery.
 
 Why does this matter?
 ---------------------
